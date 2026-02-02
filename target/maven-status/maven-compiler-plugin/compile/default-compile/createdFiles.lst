@@ -1,0 +1,7 @@
+com/example/demo/domain/Transfer.class
+com/example/demo/DemoApplication.class
+com/example/demo/domain/Transaction.class
+com/example/demo/web/TransactionController.class
+com/example/demo/domain/Withdrawal.class
+com/example/demo/domain/Payment.class
+com/example/demo/service/TransactionService.class
